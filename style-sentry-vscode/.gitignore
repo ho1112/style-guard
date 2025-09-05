@@ -10,3 +10,6 @@
 
 # macOS
 .DS_Store
+
+# token
+vsce_token.md
